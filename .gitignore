@@ -1,0 +1,30 @@
+# 本地 / 线上真实数据与备份（含业务数据与账号信息，禁止提交）
+sheetgate/data/
+*.db
+*.sqlite
+*.sqlite3
+online-backup/backup-*.json
+online-backup/backup-*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 构建产物与打包文件
+sheetgate-deploy.zip
+dist/
+build/
+
+# 工作区内部文件
+.workbuddy/
+.wbapp_*.genie
+.wbapp_*.genie.lock
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
